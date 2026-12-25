@@ -1,0 +1,8 @@
+Package: com.sayyidhussein.menu
+Name: SayyidHusseinMenu
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Floating SH menu with saved audio settings.
+Maintainer: Sayyid Hussein
+Author: Sayyid Hussein
+Section: Tweaks
